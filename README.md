@@ -31,32 +31,32 @@
 ### 🎇 Recently 最近
 
 <!-- recent-projects:start -->
-- **[CMU-15-462-Computer-Graphics-Notes](https://github.com/CHENJIAMIAN/CMU-15-462-Computer-Graphics-Notes)**<br>
-  这是一个整理 CMU 15-462/662 计算机图形学课程的中文学习资料库，包含 24 讲字幕、分集总结和转换脚本，适合想系统学习图形学或需要可检索中文材料的人。（Python）（Python）（Python）（Python）（Python）
-- **[dsh-effort-cycle](https://github.com/CHENJIAMIAN/dsh-effort-cycle)**<br>
-  为 DeepSeek Harness 输入框增加思考档位循环按钮，点击即可在模型声明的各档位间依次切换，适合需要频繁调整推理强度的对话场景。（JavaScript）（JavaScript）
 - **[dsh-thinking-toggle](https://github.com/CHENJIAMIAN/dsh-thinking-toggle)**<br>
-  给 DeepSeek Harness 输入框加一个思考开关按钮，点一下在开启与关闭模型推理之间切换，省去在模型菜单里反复翻找推理等级的步骤。（JavaScript）（JavaScript）
-- **[dsh-editable-send](https://github.com/CHENJIAMIAN/dsh-editable-send)**<br>
-  DeepSeek Harness 输入框旁的可编辑发送按钮插件，点一下就把按钮文本作为普通提问发出，默认「继续」，省去重复输入常用指令的步骤。（JavaScript）（JavaScript）
+  给 DeepSeek Harness 输入框加一个思考开关按钮，点一下在开启与关闭模型推理之间切换，省去在模型菜单里反复翻找推理等级的步骤。（JavaScript）（JavaScript）（JavaScript）
 - **[dsh-session-switch](https://github.com/CHENJIAMIAN/dsh-session-switch)**<br>
-  为 DSH 桌面版提供 Ctrl+Tab 快捷键，在当前会话与上一个会话之间快速来回切换，适合需要频繁对照两个会话内容的场景。（JavaScript）（JavaScript）（JavaScript）（JavaScript）（JavaScript）（JavaScript）（JavaScript）
+  为 DSH 桌面版提供 Ctrl+Tab 快捷键，在当前会话与上一个会话之间快速来回切换，适合需要频繁对照两个会话内容的场景。（JavaScript）（JavaScript）（JavaScript）（JavaScript）（JavaScript）（JavaScript）（JavaScript）（JavaScript）
+- **[dsh-effort-cycle](https://github.com/CHENJIAMIAN/dsh-effort-cycle)**<br>
+  为 DeepSeek Harness 输入框增加思考档位循环按钮，点击即可在模型声明的各档位间依次切换，适合需要频繁调整推理强度的对话场景。（JavaScript）（JavaScript）（JavaScript）
+- **[dsh-editable-send](https://github.com/CHENJIAMIAN/dsh-editable-send)**<br>
+  DeepSeek Harness 输入框旁的可编辑发送按钮插件，点一下就把按钮文本作为普通提问发出，默认「继续」，省去重复输入常用指令的步骤。（JavaScript）（JavaScript）（JavaScript）
+- **[CMU-15-462-Computer-Graphics-Notes](https://github.com/CHENJIAMIAN/CMU-15-462-Computer-Graphics-Notes)**<br>
+  这是一个整理 CMU 15-462/662 计算机图形学课程的中文学习资料库，包含 24 讲字幕、分集总结和转换脚本，适合想系统学习图形学或需要可检索中文材料的人。（Python）（Python）（Python）（Python）（Python）（Python）
 - **[agent-cli-updater](https://github.com/CHENJIAMIAN/agent-cli-updater)**<br>
-  这是一个在 Windows 上自动更新代理 CLI 工具的 PowerShell 脚本，适合需要定时保持命令行工具为最新版本的开发者使用。（PowerShell）（PowerShell）（PowerShell）（PowerShell）（PowerShell）（PowerShell）（PowerShell）
+  这是一个在 Windows 上自动更新代理 CLI 工具的 PowerShell 脚本，适合需要定时保持命令行工具为最新版本的开发者使用。（PowerShell）（PowerShell）（PowerShell）（PowerShell）（PowerShell）（PowerShell）（PowerShell）（PowerShell）
 - **[html_to_ppt](https://github.com/CHENJIAMIAN/html_to_ppt)**<br>
-  一个将 HTML 网页幻灯片高保真转换为 PowerPoint 文件的工具，适合需要把 ChatGLM 生成的网页演示快速转为可编辑 PPT 的场景。（HTML）（HTML）（HTML）（HTML）（HTML）（HTML）（HTML）
+  一个将 HTML 网页幻灯片高保真转换为 PowerPoint 文件的工具，适合需要把 ChatGLM 生成的网页演示快速转为可编辑 PPT 的场景。（HTML）（HTML）（HTML）（HTML）（HTML）（HTML）（HTML）（HTML）
 - **[threejs-timeline](https://github.com/CHENJIAMIAN/threejs-timeline)**<br>
-  这是一个基于 Three.js TSL 的可配置立体时间轴，用毛玻璃立柱沿时间轴排列展示年份数据，适合制作发展历程或年度事件的可视化页面。（JavaScript）（JavaScript）（JavaScript）（JavaScript）（JavaScript）（JavaScript）（JavaScript）
+  这是一个基于 Three.js TSL 的可配置立体时间轴，用毛玻璃立柱沿时间轴排列展示年份数据，适合制作发展历程或年度事件的可视化页面。（JavaScript）（JavaScript）（JavaScript）（JavaScript）（JavaScript）（JavaScript）（JavaScript）（JavaScript）
 - **[Blog](https://github.com/CHENJIAMIAN/Blog)**<br>
   这是一个 Obsidian 笔记库，通过 GitHub Actions 自动构建并部署 VitePress 博客，适合想用笔记直接生成个人博客的写作者。
 - **[GAMES102-subtitles](https://github.com/CHENJIAMIAN/GAMES102-subtitles)**<br>
   GAMES102 几何建模与处理课程全部 15 集中文字幕合集，提供 SRT 文件及配套总结，便于配合视频学习与复习。
 - **[bmap-singlehtml](https://github.com/CHENJIAMIAN/bmap-singlehtml)**<br>
-  这是一个百度地图与 MapV 的纯 HTML 单页示例集合，打开页面并填入自己的浏览器端 AK 即可运行，适合快速上手 WebGIS 可视化开发。（HTML）（HTML）（HTML）（HTML）（HTML）（HTML）（HTML）
+  这是一个百度地图与 MapV 的纯 HTML 单页示例集合，打开页面并填入自己的浏览器端 AK 即可运行，适合快速上手 WebGIS 可视化开发。（HTML）（HTML）（HTML）（HTML）（HTML）（HTML）（HTML）（HTML）
 - **[awesome-chatgpt-prompts-zh-CN](https://github.com/CHENJIAMIAN/awesome-chatgpt-prompts-zh-CN)**<br>
-  这是一个将上游两千余条 ChatGPT 提示词完整翻译为简体中文的合集，并附 AIPRM 提示词库快照，提供 CSV、JSON、Markdown 等多种格式，方便中文用户检索、复制或作为数据集使用。（HTML）（HTML）（HTML）（HTML）（HTML）（HTML）（HTML）
+  这是一个将上游两千余条 ChatGPT 提示词完整翻译为简体中文的合集，并附 AIPRM 提示词库快照，提供 CSV、JSON、Markdown 等多种格式，方便中文用户检索、复制或作为数据集使用。（HTML）（HTML）（HTML）（HTML）（HTML）（HTML）（HTML）（HTML）
 - **[commandcode-proxy](https://github.com/CHENJIAMIAN/commandcode-proxy)**<br>
-  将 Command Code API 反向代理为 OpenAI 与 Anthropic 兼容接口，支持模型白名单，便于在现有客户端中直接接入使用。（JavaScript）（JavaScript）（JavaScript）（JavaScript）（JavaScript）（JavaScript）（JavaScript）
+  将 Command Code API 反向代理为 OpenAI 与 Anthropic 兼容接口，支持模型白名单，便于在现有客户端中直接接入使用。（JavaScript）（JavaScript）（JavaScript）（JavaScript）（JavaScript）（JavaScript）（JavaScript）（JavaScript）
 - **[ht-vs-threejs](https://github.com/CHENJIAMIAN/ht-vs-threejs)**<br>
   这是一份 16 章的对比文档，逐层拆解 HT for Web 与 Three.js 在数据模型、渲染管线、着色器、动画与插件机制上的实现差异，帮助开发者看清两者架构边界与迁移要点。
 - **[bambu-studio-analysis](https://github.com/CHENJIAMIAN/bambu-studio-analysis)**<br>
